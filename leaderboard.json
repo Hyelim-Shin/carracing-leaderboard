@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30 00:03",
+  "updated": "2026-11-30 16:25",
   "ranking": [
     {
       "rank": 1,
@@ -39,6 +39,18 @@
     },
     {
       "rank": 7,
+      "team": "예공제 미남들",
+      "public": 893.0,
+      "submissions": 1
+    },
+    {
+      "rank": 8,
+      "team": "Blom",
+      "public": 873.0,
+      "submissions": 1
+    },
+    {
+      "rank": 9,
       "team": "Choloneta",
       "public": 826.2,
       "submissions": 1
