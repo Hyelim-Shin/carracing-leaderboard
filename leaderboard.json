@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30 16:25",
+  "updated": "2026-12-01 00:08",
   "ranking": [
     {
       "rank": 1,
@@ -21,27 +21,27 @@
     },
     {
       "rank": 4,
+      "team": "예공제 미남들",
+      "public": 920.1,
+      "submissions": 2
+    },
+    {
+      "rank": 5,
       "team": "감자돌이",
       "public": 918.9,
       "submissions": 5
     },
     {
-      "rank": 5,
+      "rank": 6,
       "team": "울랄라",
       "public": 905.5,
       "submissions": 3
     },
     {
-      "rank": 6,
+      "rank": 7,
       "team": "dirhj",
       "public": 894.2,
-      "submissions": 2
-    },
-    {
-      "rank": 7,
-      "team": "예공제 미남들",
-      "public": 893.0,
-      "submissions": 1
+      "submissions": 3
     },
     {
       "rank": 8,
