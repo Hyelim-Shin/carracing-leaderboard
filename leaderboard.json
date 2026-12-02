@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-01 00:08",
+  "updated": "2026-12-02 00:06",
   "ranking": [
     {
       "rank": 1,
       "team": "INFINITI",
       "public": 930.8,
-      "submissions": 2
+      "submissions": 3
     },
     {
       "rank": 2,
@@ -23,7 +23,7 @@
       "rank": 4,
       "team": "예공제 미남들",
       "public": 920.1,
-      "submissions": 2
+      "submissions": 3
     },
     {
       "rank": 5,
@@ -51,6 +51,12 @@
     },
     {
       "rank": 9,
+      "team": "happy",
+      "public": 858.2,
+      "submissions": 1
+    },
+    {
+      "rank": 10,
       "team": "Choloneta",
       "public": 826.2,
       "submissions": 1
