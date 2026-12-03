@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02 00:06",
+  "updated": "2026-12-03 00:06",
   "ranking": [
     {
       "rank": 1,
@@ -9,21 +9,21 @@
     },
     {
       "rank": 2,
+      "team": "예공제 미남들",
+      "public": 928.5,
+      "submissions": 4
+    },
+    {
+      "rank": 3,
       "team": "HyunDrive",
       "public": 926.2,
       "submissions": 13
     },
     {
-      "rank": 3,
+      "rank": 4,
       "team": "Reinforcement_material",
       "public": 920.6,
       "submissions": 10
-    },
-    {
-      "rank": 4,
-      "team": "예공제 미남들",
-      "public": 920.1,
-      "submissions": 3
     },
     {
       "rank": 5,
@@ -45,20 +45,20 @@
     },
     {
       "rank": 8,
+      "team": "Choloneta",
+      "public": 876.9,
+      "submissions": 2
+    },
+    {
+      "rank": 9,
       "team": "Blom",
       "public": 873.0,
       "submissions": 1
     },
     {
-      "rank": 9,
+      "rank": 10,
       "team": "happy",
       "public": 858.2,
-      "submissions": 1
-    },
-    {
-      "rank": 10,
-      "team": "Choloneta",
-      "public": 826.2,
       "submissions": 1
     }
   ]
