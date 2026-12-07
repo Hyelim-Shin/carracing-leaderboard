@@ -1,65 +1,77 @@
 {
-  "updated": "2026-12-06 00:05",
+  "updated": "2026-12-07 00:06",
   "ranking": [
     {
       "rank": 1,
+      "team": "조제알도",
+      "public": 931.9,
+      "submissions": 1
+    },
+    {
+      "rank": 2,
       "team": "INFINITI",
       "public": 930.8,
       "submissions": 3
     },
     {
-      "rank": 2,
+      "rank": 3,
       "team": "예공제 미남들",
       "public": 928.5,
       "submissions": 4
     },
     {
-      "rank": 3,
+      "rank": 4,
       "team": "HyunDrive",
       "public": 926.2,
       "submissions": 13
     },
     {
-      "rank": 4,
+      "rank": 5,
       "team": "Reinforcement_material",
       "public": 920.6,
-      "submissions": 10
+      "submissions": 11
     },
     {
-      "rank": 5,
+      "rank": 6,
       "team": "감자돌이",
       "public": 918.9,
       "submissions": 5
     },
     {
-      "rank": 6,
+      "rank": 7,
       "team": "울랄라",
       "public": 905.5,
       "submissions": 3
     },
     {
-      "rank": 7,
+      "rank": 8,
       "team": "dirhj",
       "public": 894.2,
       "submissions": 6
     },
     {
-      "rank": 8,
+      "rank": 9,
       "team": "Choloneta",
       "public": 876.9,
       "submissions": 2
     },
     {
-      "rank": 9,
+      "rank": 10,
       "team": "Blom",
       "public": 873.0,
       "submissions": 1
     },
     {
-      "rank": 10,
+      "rank": 11,
       "team": "happy",
       "public": 858.2,
       "submissions": 2
+    },
+    {
+      "rank": 12,
+      "team": "TeslaEmployMe",
+      "public": 833.6,
+      "submissions": 1
     }
   ]
 }
