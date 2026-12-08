@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07 00:06",
+  "updated": "2026-12-08 00:04",
   "ranking": [
     {
       "rank": 1,
@@ -71,6 +71,12 @@
       "rank": 12,
       "team": "TeslaEmployMe",
       "public": 833.6,
+      "submissions": 1
+    },
+    {
+      "rank": 13,
+      "team": "한가온",
+      "public": 779.1,
       "submissions": 1
     }
   ]
